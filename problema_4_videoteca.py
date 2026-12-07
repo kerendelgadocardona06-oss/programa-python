@@ -1,23 +1,3 @@
-"""
-UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA - UNAD
-Escuela de Ciencias Básicas, Tecnología e Ingeniería (ECBTI)
-Programa Académico: Ingeniería Multimedia
-Curso: Fundamentos de Programación (Código: 213022)
-Fase 5 - Evaluación Final POA
-
-Estudiante: Keren Daniela Delgado Cardona
-Identificación: C.C. 1006848173
-Grupo Colaborativo: 213022_825
-Tutor: Pablo Francisco Hernández
-
-Problema 4: Videoteca Digital
-Descripción:
-    Una videoteca digital almacena información de su catálogo en una matriz con
-    el formato: [Título, Año de lanzamiento, Calificación (1 a 10), Género].
-    El sistema implementa una función modular para contar cuántos títulos cumplen
-    simultáneamente con una calificación mayor o igual a un umbral definido y un
-    año de lanzamiento mayor o igual a un año límite establecido.
-"""
 
 # ==============================================================================
 # CONSTANTES DEL SISTEMA (CRITERIOS POR DEFECTO)
